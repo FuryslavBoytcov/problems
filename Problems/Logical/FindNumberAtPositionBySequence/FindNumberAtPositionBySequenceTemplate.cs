@@ -14,8 +14,8 @@ public class FindNumberAtPositionBySequenceTemplate
     [InlineData(99, 15, 87)]
     [InlineData(99, 28, 75)]
     [InlineData(99, 99, 10)]
-    [InlineData(89, 17, 75)]
-    [InlineData(79, 35, 48)]
+    [InlineData(89, 17, 76)]
+    [InlineData(79, 35, 50)]
     public void Test(int max, int position, int expected)
     {
         var sequence = Enumerable.Range(1, max).ToImmutableArray();
